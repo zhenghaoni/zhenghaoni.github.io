@@ -203,6 +203,22 @@ img {
   line-height: 1.7;
 }
 
+.sidebar-map {
+  width: 100%;
+  max-width: 250px;
+  margin: 22px auto 0;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.sidebar-map iframe,
+.sidebar-map img,
+.sidebar-map canvas {
+  width: 100%;
+  max-width: 100%;
+  display: block;
+}
+
 .content {
   flex: 1;
   min-width: 0;

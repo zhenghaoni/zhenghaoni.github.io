@@ -231,7 +231,6 @@ img {
 }
 
 .experience-card,
-.project-card,
 .compact-card {
   border: 1px solid var(--border);
   border-radius: 18px;
@@ -247,24 +246,38 @@ img {
   margin-bottom: 18px;
 }
 
-.institution-logo {
-  width: 62px;
-  height: 62px;
-  border-radius: 18px;
-  flex: 0 0 62px;
-  object-fit: contain;
-  padding: 8px;
+.institution-mark {
+  width: 120px;
+  min-width: 120px;
+  max-width: 120px;
+  height: 64px;
+  flex: 0 0 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 10px;
   border: 1px solid var(--border);
+  border-radius: 14px;
   background: var(--surface);
   box-shadow: 0 2px 8px var(--shadow);
+  overflow: hidden;
+}
+
+.institution-logo {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  height: 100%;
+  object-fit: contain;
+  display: block;
 }
 
 .experience-copy {
+  flex: 1 1 auto;
   min-width: 0;
 }
 
-.item-title,
-.project-title {
+.item-title {
   margin: 0 0 4px;
   font-size: 17px;
   line-height: 1.4;
@@ -287,49 +300,11 @@ img {
   color: var(--muted);
 }
 
-.project-card {
-  display: flex;
-  gap: 18px;
-  padding: 16px;
-  margin-bottom: 18px;
-  align-items: center;
-}
-
-.project-thumb {
-  width: 150px;
-  height: 94px;
-  object-fit: cover;
-  border-radius: 14px;
-  border: 1px solid var(--border);
-  background: var(--surface);
-  flex: 0 0 150px;
-}
-
-.project-copy {
-  min-width: 0;
-}
-
-.project-description {
-  margin: 0;
-  color: var(--muted);
-}
-
 .compact-card {
   padding: 20px 22px;
 }
 
 .compact-card p:last-child {
-  margin-bottom: 0;
-}
-
-.award-item {
-  display: flex;
-  gap: 14px;
-  align-items: flex-start;
-  margin-bottom: 14px;
-}
-
-.award-item:last-child {
   margin-bottom: 0;
 }
 
@@ -369,18 +344,19 @@ img {
   font-size: 14px;
 }
 
-.award-mark {
-  width: 34px;
-  height: 34px;
-  border-radius: 999px;
-  flex: 0 0 34px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  background: var(--accent-soft);
-  color: var(--accent);
-  font-size: 12px;
-  font-weight: 700;
+.honors-list {
+  margin: 0;
+  padding-left: 20px;
+  color: var(--muted);
+}
+
+.honors-list li {
+  margin-bottom: 10px;
+  line-height: 1.7;
+}
+
+.honors-list li:last-child {
+  margin-bottom: 0;
 }
 
 .site-footer {
@@ -440,21 +416,17 @@ img {
     font-size: 22px;
   }
 
-  .experience-card,
-  .project-card {
+  .experience-card {
     flex-direction: column;
     align-items: flex-start;
   }
 
-  .institution-logo {
-    width: 54px;
-    height: 54px;
-    border-radius: 16px;
+  .institution-mark {
+    width: 140px;
+    min-width: 140px;
+    max-width: 140px;
+    height: 72px;
+    flex-basis: 140px;
   }
 
-  .project-thumb {
-    width: 100%;
-    height: auto;
-    aspect-ratio: 16 / 10;
-  }
 }

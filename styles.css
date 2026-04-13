@@ -176,15 +176,15 @@ img {
   align-items: center;
   justify-content: center;
   color: var(--muted);
-  background: var(--surface);
-  box-shadow: 0 2px 12px var(--shadow);
+  background: transparent;
+  box-shadow: none;
 }
 
 .social-icons a:hover {
-  color: #fff;
-  background: var(--accent);
+  color: var(--accent);
+  background: transparent;
   text-decoration: none;
-  transform: translateY(-2px);
+  transform: none;
 }
 
 .sidebar-note {
@@ -272,11 +272,11 @@ img {
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 8px 10px;
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  background: var(--surface);
-  box-shadow: 0 2px 8px var(--shadow);
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
   overflow: hidden;
 }
 

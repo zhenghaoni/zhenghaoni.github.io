@@ -189,12 +189,12 @@ img {
 
 .sidebar-note {
   margin-top: 36px;
-  padding: 18px 20px;
-  border: 1px solid var(--border);
-  border-radius: 18px;
-  background: var(--surface);
+  padding: 6px 0 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
   color: var(--muted);
-  box-shadow: 0 2px 12px var(--shadow);
+  box-shadow: none;
 }
 
 .sidebar-note p {
@@ -248,18 +248,19 @@ img {
 
 .experience-card,
 .compact-card {
-  border: 1px solid var(--border);
-  border-radius: 18px;
-  background: color-mix(in srgb, var(--surface) 92%, transparent);
-  box-shadow: 0 3px 18px var(--shadow);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
 }
 
 .experience-card {
   display: flex;
   gap: 18px;
   align-items: flex-start;
-  padding: 18px 20px;
-  margin-bottom: 18px;
+  padding: 14px 0;
+  margin-bottom: 0;
+  border-bottom: 1px solid var(--border);
 }
 
 .institution-mark {
@@ -317,7 +318,7 @@ img {
 }
 
 .compact-card {
-  padding: 20px 22px;
+  padding: 4px 0 0;
 }
 
 .compact-card p:last-child {
@@ -330,11 +331,12 @@ img {
 }
 
 .publication-item {
-  padding: 20px 22px;
-  border: 1px solid var(--border);
-  border-radius: 18px;
-  background: color-mix(in srgb, var(--surface) 92%, transparent);
-  box-shadow: 0 3px 18px var(--shadow);
+  padding: 14px 0;
+  border: 0;
+  border-bottom: 1px solid var(--border);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
 }
 
 .publication-title {

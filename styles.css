@@ -247,19 +247,16 @@ img {
   margin-bottom: 18px;
 }
 
-.institution-badge {
+.institution-logo {
   width: 62px;
   height: 62px;
   border-radius: 18px;
   flex: 0 0 62px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  background: var(--accent-soft);
-  color: var(--accent);
-  font-size: 14px;
-  font-weight: 700;
-  letter-spacing: 0.04em;
+  object-fit: contain;
+  padding: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  box-shadow: 0 2px 8px var(--shadow);
 }
 
 .experience-copy {
@@ -449,7 +446,7 @@ img {
     align-items: flex-start;
   }
 
-  .institution-badge {
+  .institution-logo {
     width: 54px;
     height: 54px;
     border-radius: 16px;

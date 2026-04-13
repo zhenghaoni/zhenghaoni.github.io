@@ -23,10 +23,16 @@
 </head>
 
 <body>
-    {% include header.html %}
     {% include nav.html %}
-    {{ content }}
-    {% include footer.html %}
+    <div class="wrapper">
+        <aside class="sidebar">
+            {% include header.html %}
+        </aside>
+        <main class="content">
+            {{ content }}
+            {% include footer.html %}
+        </main>
+    </div>
     {% include scripts.html %}
 </body>
 

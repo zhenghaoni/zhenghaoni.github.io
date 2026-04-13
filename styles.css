@@ -228,10 +228,24 @@ img {
 }
 
 .section-title {
-  margin: 0 0 18px;
-  padding-bottom: 0;
+  position: relative;
+  display: inline-block;
+  margin: 0 0 26px;
+  padding-bottom: 14px;
   font-size: 24px;
   font-weight: 600;
+  color: var(--accent);
+}
+
+.section-title::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 190px;
+  height: 3px;
+  background: color-mix(in srgb, var(--accent) 88%, transparent);
+  border-radius: 999px;
 }
 
 .section-body p {
@@ -244,6 +258,42 @@ img {
   align-items: flex-start;
   padding: 12px 0 18px;
   margin-bottom: 10px;
+}
+
+.experience-timeline {
+  position: relative;
+}
+
+.experience-timeline::before {
+  content: "";
+  position: absolute;
+  left: 13px;
+  top: 18px;
+  bottom: 28px;
+  width: 3px;
+  background: color-mix(in srgb, var(--accent) 82%, transparent);
+  border-radius: 999px;
+}
+
+.experience-timeline .entry-row {
+  display: grid;
+  grid-template-columns: 28px 110px minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+  position: relative;
+  padding: 14px 0 30px;
+  margin-bottom: 0;
+}
+
+.timeline-node {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  margin-top: 20px;
+  background: var(--accent);
+  box-shadow: 0 0 0 8px var(--bg);
+  position: relative;
+  z-index: 1;
 }
 
 .institution-mark {
@@ -261,6 +311,14 @@ img {
   background: transparent;
   box-shadow: none;
   overflow: hidden;
+}
+
+.experience-timeline .institution-mark {
+  width: 110px;
+  min-width: 110px;
+  max-width: 110px;
+  height: 110px;
+  align-self: start;
 }
 
 .institution-logo {
@@ -426,9 +484,43 @@ img {
     font-size: 22px;
   }
 
+  .section-title::after {
+    width: 150px;
+  }
+
   .entry-row {
     flex-direction: column;
     align-items: flex-start;
+  }
+
+  .experience-timeline::before {
+    left: 10px;
+  }
+
+  .experience-timeline .entry-row {
+    grid-template-columns: 22px 1fr;
+    gap: 16px;
+    padding: 10px 0 24px;
+  }
+
+  .timeline-node {
+    width: 18px;
+    height: 18px;
+    margin-top: 28px;
+    box-shadow: 0 0 0 6px var(--bg);
+  }
+
+  .experience-timeline .institution-mark {
+    grid-column: 2;
+    width: 96px;
+    min-width: 96px;
+    max-width: 96px;
+    height: 96px;
+    margin-bottom: 4px;
+  }
+
+  .experience-timeline .experience-copy {
+    grid-column: 2;
   }
 
   .institution-mark {

@@ -64,7 +64,6 @@ img {
   justify-content: center;
   align-items: center;
   background: color-mix(in srgb, var(--bg) 92%, transparent);
-  border-bottom: 1px solid var(--border);
   backdrop-filter: blur(10px);
   z-index: 1000;
 }
@@ -134,7 +133,6 @@ img {
   margin: 0 auto 28px;
   border-radius: 50%;
   overflow: hidden;
-  box-shadow: 0 10px 30px var(--shadow);
 }
 
 .avatar img {
@@ -207,7 +205,6 @@ img {
   width: 100%;
   max-width: 250px;
   margin: 22px auto 0;
-  border-radius: 16px;
   overflow: hidden;
 }
 
@@ -232,35 +229,21 @@ img {
 
 .section-title {
   margin: 0 0 18px;
-  padding-bottom: 10px;
+  padding-bottom: 0;
   font-size: 24px;
   font-weight: 600;
-  border-bottom: 1px solid var(--border);
 }
 
 .section-body p {
   margin: 0 0 16px;
 }
 
-.card {
-  background: transparent;
-}
-
-.experience-card,
-.compact-card {
-  border: 0;
-  border-radius: 0;
-  background: transparent;
-  box-shadow: none;
-}
-
-.experience-card {
+.entry-row {
   display: flex;
   gap: 18px;
   align-items: flex-start;
-  padding: 14px 0;
-  margin-bottom: 0;
-  border-bottom: 1px solid var(--border);
+  padding: 12px 0 18px;
+  margin-bottom: 10px;
 }
 
 .institution-mark {
@@ -294,10 +277,25 @@ img {
   min-width: 0;
 }
 
+.entry-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
 .item-title {
   margin: 0 0 4px;
   font-size: 17px;
   line-height: 1.4;
+}
+
+.item-aside {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  white-space: nowrap;
 }
 
 .item-subtitle {
@@ -317,11 +315,11 @@ img {
   color: var(--muted);
 }
 
-.compact-card {
+.compact-block {
   padding: 4px 0 0;
 }
 
-.compact-card p:last-child {
+.compact-block p:last-child {
   margin-bottom: 0;
 }
 
@@ -332,11 +330,6 @@ img {
 
 .publication-item {
   padding: 14px 0;
-  border: 0;
-  border-bottom: 1px solid var(--border);
-  border-radius: 0;
-  background: transparent;
-  box-shadow: none;
 }
 
 .publication-title {
@@ -379,7 +372,6 @@ img {
 
 .site-footer {
   padding-top: 20px;
-  border-top: 1px solid var(--border);
   color: var(--muted);
   font-size: 14px;
 }
@@ -434,7 +426,7 @@ img {
     font-size: 22px;
   }
 
-  .experience-card {
+  .entry-row {
     flex-direction: column;
     align-items: flex-start;
   }

@@ -1,56 +1,44 @@
 <script>
-    // Smooth scrolling for navigation links
-    document.querySelectorAll('nav a').forEach(anchor => {
-        anchor.addEventListener('click', function (e) {
-            const href = this.getAttribute('href');
-
-            if (href.startsWith('#')) {
-                e.preventDefault();
-
-                // Remove active class from all links
-                document.querySelectorAll('nav a').forEach(link => {
-                    link.classList.remove('active');
-                });
-
-                // Add active class to clicked link
-                this.classList.add('active');
-
-                const targetElement = document.querySelector(href);
-                if (targetElement) {
-                    const offsetTop = targetElement.offsetTop;
-
-                    window.scrollTo({
-                        top: offsetTop - 60,
-                        behavior: 'smooth'
-                    });
-                }
-            }
-            // For external links, the default browser action will be followed.
+    document.querySelectorAll('a[href^="#"]').forEach(link => {
+        link.addEventListener('click', event => {
+            const target = document.querySelector(link.getAttribute('href'));
+            if (!target) return;
+            event.preventDefault();
+            window.scrollTo({
+                top: target.offsetTop - 78,
+                behavior: 'smooth'
+            });
         });
     });
 
-    // Update active navigation item on scroll
-    window.addEventListener('scroll', () => {
-        const sections = document.querySelectorAll('section');
-        const navLinks = document.querySelectorAll('nav a');
+    const themeToggle = document.getElementById('themeToggle');
+    const root = document.documentElement;
+    const icon = themeToggle ? themeToggle.querySelector('i') : null;
+    const storedTheme = localStorage.getItem('site-theme');
 
-        let current = '';
-
-        sections.forEach(section => {
-            const sectionTop = section.offsetTop;
-            const sectionHeight = section.clientHeight;
-
-            if (window.pageYOffset >= sectionTop - 100) {
-                current = section.getAttribute('id');
+    function setTheme(theme) {
+        if (theme === 'dark') {
+            root.setAttribute('data-theme', 'dark');
+            if (icon) {
+                icon.classList.remove('fa-moon');
+                icon.classList.add('fa-sun');
             }
-        });
-
-        navLinks.forEach(link => {
-            link.classList.remove('active');
-            if (link.getAttribute('href') === `#${current}`) {
-                link.classList.add('active');
+        } else {
+            root.setAttribute('data-theme', 'light');
+            if (icon) {
+                icon.classList.remove('fa-sun');
+                icon.classList.add('fa-moon');
             }
+        }
+        localStorage.setItem('site-theme', theme);
+    }
+
+    setTheme(storedTheme || 'light');
+
+    if (themeToggle) {
+        themeToggle.addEventListener('click', () => {
+            const nextTheme = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+            setTheme(nextTheme);
         });
-    });
+    }
 </script>
-<script src="js/scroll-animation.js"></script>

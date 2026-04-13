@@ -230,8 +230,8 @@ img {
 .section-title {
   position: relative;
   display: inline-block;
-  margin: 0 0 26px;
-  padding-bottom: 14px;
+  margin: 0 0 24px;
+  padding-bottom: 12px;
   font-size: 24px;
   font-weight: 600;
   color: var(--accent);
@@ -242,8 +242,8 @@ img {
   position: absolute;
   left: 0;
   bottom: 0;
-  width: 190px;
-  height: 3px;
+  width: 100%;
+  height: 2px;
   background: color-mix(in srgb, var(--accent) 88%, transparent);
   border-radius: 999px;
 }
@@ -267,31 +267,31 @@ img {
 .experience-timeline::before {
   content: "";
   position: absolute;
-  left: 13px;
+  left: 8px;
   top: 18px;
-  bottom: 28px;
-  width: 3px;
+  bottom: 30px;
+  width: 2px;
   background: color-mix(in srgb, var(--accent) 82%, transparent);
   border-radius: 999px;
 }
 
 .experience-timeline .entry-row {
   display: grid;
-  grid-template-columns: 28px 110px minmax(0, 1fr);
-  gap: 24px;
+  grid-template-columns: 18px 92px minmax(0, 1fr);
+  gap: 18px;
   align-items: start;
   position: relative;
-  padding: 14px 0 30px;
+  padding: 10px 0 26px;
   margin-bottom: 0;
 }
 
 .timeline-node {
-  width: 20px;
-  height: 20px;
+  width: 16px;
+  height: 16px;
   border-radius: 50%;
-  margin-top: 20px;
+  margin-top: 18px;
   background: var(--accent);
-  box-shadow: 0 0 0 8px var(--bg);
+  box-shadow: 0 0 0 6px var(--bg);
   position: relative;
   z-index: 1;
 }
@@ -314,11 +314,37 @@ img {
 }
 
 .experience-timeline .institution-mark {
-  width: 110px;
-  min-width: 110px;
-  max-width: 110px;
-  height: 110px;
+  width: 92px;
+  min-width: 92px;
+  max-width: 92px;
+  height: 72px;
   align-self: start;
+}
+
+.experience-timeline .institution-logo {
+  object-position: center;
+}
+
+.experience-timeline .experience-copy {
+  padding-top: 2px;
+}
+
+.experience-timeline .item-title {
+  margin-bottom: 6px;
+}
+
+.experience-timeline .item-subtitle {
+  margin-bottom: 8px;
+  color: color-mix(in srgb, var(--text) 92%, transparent);
+}
+
+.experience-timeline .item-meta {
+  margin-bottom: 10px;
+}
+
+.experience-timeline .item-note {
+  max-width: 58ch;
+  line-height: 1.75;
 }
 
 .institution-logo {
@@ -484,39 +510,35 @@ img {
     font-size: 22px;
   }
 
-  .section-title::after {
-    width: 150px;
-  }
-
   .entry-row {
     flex-direction: column;
     align-items: flex-start;
   }
 
   .experience-timeline::before {
-    left: 10px;
+    left: 7px;
   }
 
   .experience-timeline .entry-row {
-    grid-template-columns: 22px 1fr;
-    gap: 16px;
-    padding: 10px 0 24px;
+    grid-template-columns: 16px 1fr;
+    gap: 14px;
+    padding: 10px 0 22px;
   }
 
   .timeline-node {
-    width: 18px;
-    height: 18px;
-    margin-top: 28px;
-    box-shadow: 0 0 0 6px var(--bg);
+    width: 14px;
+    height: 14px;
+    margin-top: 20px;
+    box-shadow: 0 0 0 5px var(--bg);
   }
 
   .experience-timeline .institution-mark {
     grid-column: 2;
-    width: 96px;
-    min-width: 96px;
-    max-width: 96px;
-    height: 96px;
-    margin-bottom: 4px;
+    width: 84px;
+    min-width: 84px;
+    max-width: 84px;
+    height: 60px;
+    margin-bottom: 2px;
   }
 
   .experience-timeline .experience-copy {

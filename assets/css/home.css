@@ -212,7 +212,7 @@ code { font-family: var(--font-mono); font-size: 0.88em; }
   display: block;
 }
 
-/* ---------- Timeline (education, experience) ---------- */
+/* ---------- Timeline (education) ---------- */
 .timeline { list-style: none; margin: 0; padding: 0; }
 .timeline-item {
   position: relative;

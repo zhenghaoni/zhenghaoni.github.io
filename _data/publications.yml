@@ -7,7 +7,7 @@
     Xi Lin<sup>*</sup>, Zhixu Li<sup>*</sup>, Wenqian Zhang<sup>*</sup>, <strong>Zhenghao Ni</strong>, Dayong Fang, Jiachen Li
   venue: arXiv preprint, 2026
   badge: arXiv
-  thumb: /assets/img/pubs/wasd.jpg
+  thumb: /assets/img/pubs/wasd-teaser.jpg
   links:
     - { label: alphaXiv, url: "https://www.alphaxiv.org/abs/2612.02446", icon: fa-regular fa-file-lines }
     - { label: PDF, url: "https://arxiv.org/pdf/2612.02446", icon: fa-regular fa-file-pdf }

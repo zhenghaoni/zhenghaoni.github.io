@@ -1,29 +1,34 @@
-<section class="section" id="publications">
-    <h3 class="section-title">Publications</h3>
-    <div class="section-body">
-        <p class="publication-note">* Equal contribution.</p>
-        <div class="publication-list">
-            <article class="publication-item">
-                <p class="publication-title"><strong>Learning via Self-Consistency for Diffusion-based Video Reasoning</strong></p>
-                <p class="publication-authors"><strong>Zhenghao Ni</strong>, Weimin Qiu, Meng Tang</p>
-                <p class="publication-venue"><em>arXiv preprint, 2026</em></p>
-                <p class="publication-links"><a href="https://arxiv.org/abs/2609.36826" target="_blank" rel="noreferrer">arXiv</a> · <a href="https://arxiv.org/pdf/2609.36826" target="_blank" rel="noreferrer">PDF</a></p>
-            </article>
-            <article class="publication-item">
-                <p class="publication-title"><strong>FlexiWorld: Learning and Planning via Flexible Action Chunks Across Multiple Time Scales</strong></p>
-                <p class="publication-authors">Shidu Ren*, Qilin Gu*, <strong>Zhenghao Ni*</strong>, Junhan Sun, Jiaqi Wang, Damien Scieur, Yunze Liu</p>
-                <p class="publication-venue"><em>arXiv preprint, 2026</em></p>
-                <p class="publication-links"><a href="https://arxiv.org/abs/2609.35138" target="_blank" rel="noreferrer">arXiv</a> · <a href="https://arxiv.org/pdf/2609.35138" target="_blank" rel="noreferrer">PDF</a></p>
-            </article>
-
-            <article class="publication-item">
-                <p class="publication-title"><strong>Interpretable-MTLNet: A Kolmogorov-Arnold Network for Multitask Mental Health Prediction</strong></p>
-                <p class="publication-authors">Mai Ali*, <strong>Zhenghao Ni*</strong>, Deepa Kundur</p>
-                <p class="publication-venue"><em>NeurIPS 2025 Workshop on BrainBodyFM</em></p>
-                <p class="publication-links">
-                    <a href="https://openreview.net/pdf?id=xypzPCMBah" target="_blank" rel="noreferrer">PDF</a>
-                </p>
-            </article>
-        </div>
-    </div>
+<section id="publications" class="section">
+  <h2 class="section-title">Publications</h2>
+  <p class="pub-note muted"><sup>*</sup> Equal contribution.</p>
+  <div class="pubs">
+    <ol class="bibliography">
+      {% for p in site.data.publications %}
+      <li>
+        <article class="pub" id="{{ p.id }}">
+          <div class="pub-thumb">
+            {% if p.thumb %}
+            <img class="pub-media" src="{{ p.thumb | relative_url }}" alt="{{ p.title | escape }}" loading="lazy">
+            {% else %}
+            <div class="pub-media pub-placeholder" aria-hidden="true"><i class="{{ p.thumb_icon | default: 'fa-regular fa-file-lines' }}"></i></div>
+            {% endif %}
+            {% if p.badge %}<span class="pub-badge">{{ p.badge }}</span>{% endif %}
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">{% if p.url %}<a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</h3>
+            <div class="pub-authors">{{ p.authors }}</div>
+            <div class="pub-venue"><em>{{ p.venue }}</em>{% if p.award %}<span class="pub-award"><i class="fa-solid fa-star"></i>{{ p.award }}</span>{% endif %}</div>
+            <div class="pub-links">
+              {% for l in p.links %}<a class="pill" href="{{ l.url }}" target="_blank" rel="noopener"><i class="{{ l.icon }}"></i>{{ l.label }}</a>{% endfor %}
+              {% if p.abstract %}<button class="pill" type="button" data-toggle="abstract" aria-expanded="false"><i class="fa-solid fa-align-left"></i>Abstract</button>{% endif %}
+              {% if p.bibtex %}<button class="pill" type="button" data-toggle="bibtex" aria-expanded="false"><i class="fa-solid fa-quote-right"></i>BibTeX</button>{% endif %}
+            </div>
+            {% if p.abstract %}<div class="pub-drawer" data-drawer="abstract" hidden><p>{{ p.abstract }}</p></div>{% endif %}
+            {% if p.bibtex %}<div class="pub-drawer" data-drawer="bibtex" hidden><pre><code>{{ p.bibtex | escape }}</code></pre></div>{% endif %}
+          </div>
+        </article>
+      </li>
+      {% endfor %}
+    </ol>
+  </div>
 </section>

@@ -1,0 +1,8 @@
+<section id="awards" class="section">
+  <h2 class="section-title">Awards &amp; Honors</h2>
+  <ul class="awards">
+    {% for a in site.data.awards %}
+    <li>{% if a.url %}<a href="{{ a.url }}" target="_blank" rel="noopener">{{ a.name }}</a>{% else %}<strong>{{ a.name }}</strong>{% endif %}{{ a.detail }}</li>
+    {% endfor %}
+  </ul>
+</section>

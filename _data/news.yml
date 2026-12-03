@@ -1,0 +1,35 @@
+# Newest first. icon: a Font Awesome class. text: HTML.
+- date: Dec 2026
+  icon: fa-regular fa-file-lines
+  text: >-
+    <a href="https://arxiv.org/abs/2612.02446" target="_blank" rel="noopener">WASD: Writing Agents Steer Dreams</a>
+    is out on arXiv!
+
+- date: Sep 2026
+  icon: fa-solid fa-flask
+  text: >-
+    Joined the <a href="https://tasl-lab.github.io/" target="_blank" rel="noopener">Trustworthy Autonomous Systems Laboratory (TASL)</a>
+    at Georgia Tech, working with <a href="https://jiachenli94.github.io/" target="_blank" rel="noopener">Prof. Jiachen Li</a>.
+
+- date: Sep 2026
+  icon: fa-regular fa-file-lines
+  text: >-
+    Two preprints released:
+    <a href="https://arxiv.org/abs/2609.36826" target="_blank" rel="noopener">Learning via Self-Consistency for Diffusion-based Video Reasoning</a>
+    and <a href="https://arxiv.org/abs/2609.35138" target="_blank" rel="noopener">FlexiWorld</a>.
+
+- date: May 2026
+  icon: fa-solid fa-briefcase
+  text: >-
+    Started as a Machine Learning Engineer Intern at <strong>Tenstorrent</strong>, bringing up generative models in
+    <a href="https://github.com/tenstorrent/tt-metal" target="_blank" rel="noopener">tt-metal</a>.
+
+- date: Feb 2026
+  icon: fa-solid fa-flask
+  text: >-
+    Joined <a href="https://gsilab.ucmerced.edu/" target="_blank" rel="noopener">GSI Lab</a> at UC Merced to work with Prof. Meng Tang on video reasoning.
+
+- date: Dec 2025
+  icon: fa-regular fa-file-lines
+  text: >-
+    Interpretable-MTLNet was presented at the <strong>NeurIPS 2025 Workshop on BrainBodyFM</strong>.

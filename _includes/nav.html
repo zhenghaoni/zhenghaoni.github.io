@@ -1,9 +1,19 @@
-<nav class="top-nav">
-    <div class="nav-inner">
-        <a href="/#about" class="home-link">Home</a>
-        <a href="/availability/" class="home-link" style="margin-left: 20px">Calendar</a>
-        <button id="themeToggle" class="theme-toggle" title="Toggle color theme" aria-label="Toggle color theme">
-            <i class="fas fa-moon"></i>
-        </button>
-    </div>
-</nav>
+<header class="topbar">
+  <nav class="topbar-inner" aria-label="Sections">
+    <a class="wordmark" href="#home">{{ site.author.name }}</a>
+    <ul class="tabs">
+      <li><a href="#home" class="tab">Home</a></li>
+      <li><a href="#research" class="tab">Research</a></li>
+      <li><a href="#news" class="tab">News</a></li>
+      <li><a href="#experience" class="tab">Experience</a></li>
+      <li><a href="#publications" class="tab">Publications</a></li>
+      <li><a href="#awards" class="tab">Awards</a></li>
+      <li><a href="#contact" class="tab">Contact</a></li>
+      <li><a href="{{ '/availability/' | relative_url }}" class="tab tab-page">Calendar</a></li>
+    </ul>
+    <button class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+      <i class="fa-solid fa-moon icon-moon" aria-hidden="true"></i>
+      <i class="fa-solid fa-sun icon-sun" aria-hidden="true"></i>
+    </button>
+  </nav>
+</header>

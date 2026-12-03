@@ -1,60 +1,15 @@
-<section class="section" id="experience">
-    <h3 class="section-title">Work &amp; Research Experience</h3>
-    <div class="section-body experience-timeline">
-        <div class="entry-row">
-            <div class="timeline-node" aria-hidden="true"></div>
-            <div class="institution-mark"><img src="images/tt.png" alt="Tenstorrent logo" class="institution-logo"></div>
-            <div class="experience-copy">
-                <p class="item-title"><strong>Tenstorrent</strong></p>
-                <p class="item-subtitle">Machine Learning Engineer Intern</p>
-                <p class="item-meta">May 2026 – Present · Toronto, Canada (Hybrid)</p>
-                <p class="item-note">Brought up <strong>DiffusionGemma, Wan2.2, and MiniMax-H3</strong> on Tenstorrent hardware in <a href="https://github.com/tenstorrent/tt-metal" target="_blank" rel="noreferrer">tt-metal</a>, from initial porting to functional inference. Optimized compute kernels and integrated vLLM for high-throughput LLM serving.</p>
-            </div>
-        </div>
-
-        <div class="entry-row">
-            <div class="timeline-node" aria-hidden="true"></div>
-            <div class="institution-mark"><img src="images/uc-merced-seal.png" alt="University of California, Merced logo" class="institution-logo"></div>
-            <div class="experience-copy">
-                <p class="item-title"><strong>University of California, Merced</strong></p>
-                <p class="item-subtitle">Undergraduate Researcher</p>
-                <p class="item-meta">February 2026 – Present</p>
-                <p class="item-note">Working with Prof. Meng Tang at <a href="https://gsilab.ucmerced.edu/" target="_blank" rel="noreferrer">GSI Lab</a>. First-authored work on self-consistency for diffusion-based video reasoning: training-free test-time scaling raised visual search accuracy from <strong>48.4% to 99.0%</strong>, while early readout cut denoising steps by over half. Consensus-based Rejection Fine-Tuning with LoRA improved segmentation gIoU from 0.353 to 0.513 and 4×4 maze success from 72.0% to 84.0%.</p>
-            </div>
-        </div>
-
-        <div class="entry-row">
-            <div class="timeline-node" aria-hidden="true"></div>
-            <div class="institution-mark"><img src="images/U-of-T-logo.webp" alt="University of Toronto logo" class="institution-logo"></div>
-            <div class="experience-copy">
-                <p class="item-title"><strong>University of Toronto</strong></p>
-                <p class="item-subtitle">Undergraduate Researcher</p>
-                <p class="item-meta">March 2026 – July 2026</p>
-                <p class="item-note">Worked with <a href="https://iqua.ece.toronto.edu/bli/" target="_blank" rel="noreferrer">Prof. Baochun Li’s iQua Research Group</a> on reliable and efficient infrastructure for distributed multi-agent systems. Designed and evaluated workflow orchestration for fault tolerance, recovery, and resource efficiency; contributed to a paper under review at IEEE INFOCOM 2027.</p>
-            </div>
-        </div>
-
-        <div class="entry-row">
-            <div class="timeline-node" aria-hidden="true"></div>
-            <div class="institution-mark"><img src="images/U-of-T-logo.webp" alt="University of Toronto logo" class="institution-logo"></div>
-            <div class="experience-copy">
-                <p class="item-title"><strong>University of Toronto</strong></p>
-                <p class="item-subtitle">Undergraduate Researcher</p>
-                <p class="item-meta">May 2025 – September 2025</p>
-                <p class="item-note">Developed a KAN-based multitask model with the <a href="https://dkundur.comm.utoronto.ca/" target="_blank" rel="noreferrer">Kundur Research Group</a> for depression and anxiety prediction from wearable data, achieving <strong>0.731 macro-AUROC</strong>. Built a symbolic surrogate retaining 98.2% accuracy with interpretable rules, with work presented at the NeurIPS 2025 BrainBodyFM Workshop.</p>
-            </div>
-        </div>
-
-        <div class="entry-row">
-            <div class="timeline-node" aria-hidden="true"></div>
-            <div class="institution-mark"><img src="images/2708-universite-nationale-singapour-nus.png" alt="National University of Singapore logo" class="institution-logo"></div>
-            <div class="experience-copy">
-                <p class="item-title"><strong>National University of Singapore</strong></p>
-                <p class="item-subtitle">Research Assistant Intern</p>
-                <p class="item-meta">May 2024 – August 2024</p>
-                <p class="item-note">Fine-tuned Qwen2 and Llama 3 with LoRA as AI teaching assistants for programming contests. Deployed the models on Alibaba Cloud ECS with vLLM behind a FastAPI service with asynchronous batch processing.</p>
-            </div>
-        </div>
-
-    </div>
+<section id="experience" class="section">
+  <h2 class="section-title">Experience</h2>
+  <ul class="timeline">
+    {% for job in site.data.experience %}
+    <li class="timeline-item">
+      <div class="timeline-head">
+        <span class="item-title">{{ job.title }}</span>
+        <span class="date">{{ job.date }}</span>
+      </div>
+      <div class="item-sub">{{ job.org }}{% if job.place %}<span class="muted">, {{ job.place }}</span>{% endif %}</div>
+      {% for d in job.details %}<div class="item-detail">{{ d }}</div>{% endfor %}
+    </li>
+    {% endfor %}
+  </ul>
 </section>

@@ -1,0 +1,60 @@
+# Newest first. details: HTML lines. place: optional.
+- title: Undergraduate Researcher
+  date: Sep 2026 – Present
+  org: Georgia Institute of Technology
+  details:
+    - >-
+      <a href="https://tasl-lab.github.io/" target="_blank" rel="noopener">Trustworthy Autonomous Systems Laboratory (TASL)</a>,
+      advised by <a href="https://jiachenli94.github.io/" target="_blank" rel="noopener">Prof. Jiachen Li</a>
+    - >-
+      Co-authored <strong>WASD</strong>: an agent steers a World Action Model by rewriting its imagined future at runtime,
+      raising recovery success on LIBERO-Recover from 52.2% to 71.8%.
+
+- title: Machine Learning Engineer Intern
+  date: May 2026 – Present
+  org: Tenstorrent
+  place: Toronto, ON (Hybrid)
+  details:
+    - >-
+      Ported <strong>DiffusionGemma, Wan2.2, MiniMax-H3, MiMo 2.6 Flash, and MiniMax M3</strong> to Tenstorrent accelerators in
+      <a href="https://github.com/tenstorrent/tt-metal" target="_blank" rel="noopener">tt-metal</a>.
+    - >-
+      Optimized LLM kernels and the <a href="https://github.com/tenstorrent/vllm-tt-plugin" target="_blank" rel="noopener">vLLM plugin</a>
+      for inference throughput and latency.
+
+- title: Undergraduate Researcher
+  date: Feb 2026 – Sep 2026
+  org: University of California, Merced
+  details:
+    - >-
+      <a href="https://gsilab.ucmerced.edu/" target="_blank" rel="noopener">GSI Lab</a>, Prof. Meng Tang;
+      <a href="https://vllab.ucmerced.edu/" target="_blank" rel="noopener">Vision and Learning Lab</a>, Prof. Ming-Hsuan Yang
+    - >-
+      First-authored work on self-consistency for diffusion-based video reasoning: training-free test-time scaling raised
+      visual search accuracy from 48.4% to 99.0%, and consensus Rejection Fine-Tuning distills it into a single generation.
+
+- title: Undergraduate Researcher
+  date: Mar 2026 – Jul 2026
+  org: University of Toronto
+  details:
+    - >-
+      <a href="https://iqua.ece.toronto.edu/bli/" target="_blank" rel="noopener">iQua Research Group</a>, Prof. Baochun Li
+    - >-
+      Workflow orchestration for distributed multi-agent systems, improving fault tolerance, recovery, and resource efficiency.
+
+- title: Undergraduate Researcher
+  date: May 2025 – Sep 2025
+  org: University of Toronto
+  details:
+    - >-
+      <a href="https://dkundur.comm.utoronto.ca/" target="_blank" rel="noopener">Kundur Research Group</a>, Prof. Deepa Kundur
+    - >-
+      KAN-based multitask model for depression and anxiety prediction from wearable data (0.731 macro-AUROC), with a symbolic
+      surrogate that keeps 98.2% accuracy using interpretable rules.
+
+- title: Research Assistant Intern
+  date: May 2024 – Aug 2024
+  org: National University of Singapore
+  details:
+    - >-
+      Fine-tuned Qwen2 and Llama 3 with LoRA as AI teaching assistants for programming contests, served with vLLM and FastAPI.

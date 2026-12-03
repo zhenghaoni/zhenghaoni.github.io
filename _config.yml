@@ -1,0 +1,26 @@
+title: Zhenghao Ni
+description: >-
+  Zhenghao Ni is a Computer Engineering undergraduate at the University of Toronto
+  working on video reasoning, world models, and efficient AI systems.
+url: "https://nzhgrealish.github.io"
+baseurl: ""
+
+author:
+  name: Zhenghao Ni
+  position: Computer Engineering @ University of Toronto
+  # Reversed so the address is not in plain text; home.js reassembles it on click.
+  email_user_rev: in.oahgnehz
+  email_domain_rev: ac.otnorotu.liam
+  email_display: zhenghao.ni [at] mail [dot] utoronto [dot] ca
+  # Set to an image path (e.g. /images/personal.jpg) to show a portrait in the hero.
+  photo:
+
+google_analytics: G-G0RG0FOEKX
+last_updated: Dec 2026
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - package-lock.json
+  - availability/README.md

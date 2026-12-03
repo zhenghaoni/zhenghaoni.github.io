@@ -1,0 +1,5 @@
+# name is shown in bold; url is optional. detail follows the name directly, so start it with a space or comma.
+- name: Dean's Honours List
+  detail: " (all semesters), Faculty of Applied Science &amp; Engineering, University of Toronto"
+- name: Top 30 ECE Student
+  detail: ", Department of Electrical &amp; Computer Engineering, University of Toronto, 2023–2024"

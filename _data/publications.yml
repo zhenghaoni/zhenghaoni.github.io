@@ -1,0 +1,124 @@
+# Newest first. authors: HTML (bold your own name, <sup>*</sup> for equal contribution).
+# thumb: image under /assets/img/pubs/ (optional). links: label/url/icon. abstract and bibtex are optional.
+- id: lin2026wasd
+  title: "WASD: Writing Agents Steer Dreams"
+  url: https://arxiv.org/abs/2612.02446
+  authors: >-
+    Xi Lin<sup>*</sup>, Zhixu Li<sup>*</sup>, Wenqian Zhang<sup>*</sup>, <strong>Zhenghao Ni</strong>, Dayong Fang, Jiachen Li
+  venue: arXiv preprint, 2026
+  badge: arXiv
+  thumb: /assets/img/pubs/wasd.jpg
+  links:
+    - { label: arXiv, url: "https://arxiv.org/abs/2612.02446", icon: fa-regular fa-file-lines }
+    - { label: PDF, url: "https://arxiv.org/pdf/2612.02446", icon: fa-regular fa-file-pdf }
+    - { label: Project, url: "https://wasd-tasl.github.io/", icon: fa-solid fa-globe }
+  abstract: >-
+    General-purpose agents offer strong spatial and task reasoning but are too slow for closed-loop control; robotic
+    foundation models (RFMs) act at the control rate but struggle in out-of-distribution states. Combining them is a
+    natural choice but requires a lightweight interface for agents to reliably steer the RFM. We introduce Writing Agents
+    Steer Dreams (WASD), which steers a World Action Model (WAM) by selectively rewriting its imagined future. This
+    interface works across WAMs, improving recovery success by 15.3% absolute over the same correction in language. WASD
+    has two variants: WASD-Zero and WASD-Tune. In WASD-Zero, the agent reads and edits predicted futures once before and
+    once during execution, without retraining. On LIBERO-Recover, it raises OpenWAM from 52.2% to 67.0% and Cosmos from
+    42.7% to 61.4%, matching oracle guidance with over 40 times fewer tokens than an agent harness. However, even with
+    oracle guidance throughout execution, some failures remain unresolved, suggesting that guidance alone cannot
+    compensate for missing specific execution skills. WASD-Tune therefore additionally incorporates automatically
+    generated successful guided rollouts and a small amount of agent-generated skill data into post-training and
+    calibrates the applicability of runtime guidance, reaching a state-of-the-art 71.8% and exceeding naive
+    post-training (50.1%). Real-robot experiments further demonstrate the effectiveness of the approach.
+  bibtex: |-
+    @article{lin2026wasd,
+      title   = {{WASD}: Writing Agents Steer Dreams},
+      author  = {Lin, Xi and Li, Zhixu and Zhang, Wenqian and Ni, Zhenghao and Fang, Dayong and Li, Jiachen},
+      journal = {arXiv preprint arXiv:2612.02446},
+      year    = {2026}
+    }
+
+- id: ni2026selfconsistency
+  title: Learning via Self-Consistency for Diffusion-based Video Reasoning
+  url: https://arxiv.org/abs/2609.36826
+  authors: >-
+    <strong>Zhenghao Ni</strong>, Weimin Qiu, Meng Tang
+  venue: arXiv preprint, 2026
+  badge: arXiv
+  thumb: /assets/img/pubs/video-self-consistency.jpg
+  links:
+    - { label: arXiv, url: "https://arxiv.org/abs/2609.36826", icon: fa-regular fa-file-lines }
+    - { label: PDF, url: "https://arxiv.org/pdf/2609.36826", icon: fa-regular fa-file-pdf }
+  abstract: >-
+    Video generation models have demonstrated emerging zero-shot capabilities for visual reasoning, perception, and
+    other vision tasks. However, diffusion-based video generation is inherently stochastic, while many downstream vision
+    tasks are deterministic. Motivated by the effectiveness of self-consistency in chain-of-thought reasoning for large
+    language models, we investigate whether self-consistency can similarly improve diffusion-based video reasoning. We
+    first introduce a training-free test-time scaling method that samples multiple video generations and aggregates
+    their predictions through self-consistency. Specifically, we aggregate extracted paths, locations, or masks from
+    multiple rollouts into a consensus prediction. To reduce the inference overhead of multi-rollout generation, we read
+    out predictions early in the denoising trajectory, which preserves consensus quality while reducing denoising steps
+    by more than half. We further propose Rejection Fine-Tuning (RFT) to distill consensus predictions into the video
+    generation model. The resulting model internalizes the benefit of multi-sample consensus and requires only a single
+    generation at inference time, while substantially outperforming the original model. Experiments on three tasks,
+    including maze solving, visual search, and referring segmentation, show that both our self-consistency inference and
+    consensus distillation dramatically improve video-based perception and reasoning, without requiring ground-truth
+    videos or task-specific verification. For visual search, self-consistency raises task accuracy from 48.4% for a
+    single generation to 99.0%. The distilled model retains much of the consensus benefit with a single rollout. For
+    4×4 maze solving, consensus-based training improves single-generation strict success rate from 72.0% to 84.0% with
+    the same inference latency.
+  bibtex: |-
+    @article{ni2026selfconsistency,
+      title   = {Learning via Self-Consistency for Diffusion-based Video Reasoning},
+      author  = {Ni, Zhenghao and Qiu, Weimin and Tang, Meng},
+      journal = {arXiv preprint arXiv:2609.36826},
+      year    = {2026}
+    }
+
+- id: ren2026flexiworld
+  title: "FlexiWorld: Learning and Planning via Flexible Action Chunks Across Multiple Time Scales"
+  url: https://arxiv.org/abs/2609.35138
+  authors: >-
+    Shidu Ren<sup>*</sup>, Qilin Gu<sup>*</sup>, <strong>Zhenghao Ni<sup>*</sup></strong>, Junhan Sun, Jiaqi Wang, Damien Scieur, Yunze Liu
+  venue: arXiv preprint, 2026
+  badge: arXiv
+  thumb: /assets/img/pubs/flexiworld.jpg
+  links:
+    - { label: arXiv, url: "https://arxiv.org/abs/2609.35138", icon: fa-regular fa-file-lines }
+    - { label: PDF, url: "https://arxiv.org/pdf/2609.35138", icon: fa-regular fa-file-pdf }
+  abstract: >-
+    Latent world models predict future states for goal-directed planning using action chunks spanning multiple
+    primitive steps. Existing methods typically use fixed-length chunks and either omit goal-conditioned action
+    generation or limit their supervision to short goal spans. We introduce FlexiWorld, a JEPA-based world model that
+    combines mixed-span goal supervision with variable-length action chunks to improve long-horizon control. During
+    training, we sample varying goal spans and randomly partition the actions into variable-length chunks. We jointly
+    train the world model with a causal action encoder that embeds variable-length chunks and an autoregressive actor
+    that generates primitive actions sequentially. Student Forcing reduces exposure bias by training on generated action
+    prefixes. For planning, Actor-Residual Cross-Entropy Method (ARCEM) combines action-residual search with within-chunk
+    autoregressive feedback and chunk-boundary latent prediction. Across four benchmarks and goal distances, FlexiWorld
+    with ARCEM achieves 89.29% mean success, compared with 83.98% for the strongest baseline. PushT ablations show
+    improved direct control from mixed-span supervision, variable-length chunks, and Student Forcing. Without
+    retraining, FlexiWorld supports different planning chunk lengths: longer chunks accelerate ARCEM by approximately
+    1.3× on average while maintaining comparable average success.
+  bibtex: |-
+    @article{ren2026flexiworld,
+      title   = {{FlexiWorld}: Learning and Planning via Flexible Action Chunks Across Multiple Time Scales},
+      author  = {Ren, Shidu and Gu, Qilin and Ni, Zhenghao and Sun, Junhan and Wang, Jiaqi and Scieur, Damien and Liu, Yunze},
+      journal = {arXiv preprint arXiv:2609.35138},
+      year    = {2026}
+    }
+
+- id: ali2025mtlnet
+  title: "Interpretable-MTLNet: A Kolmogorov-Arnold Network for Multitask Mental Health Prediction"
+  url: https://openreview.net/forum?id=xypzPCMBah
+  authors: >-
+    Mai Ali<sup>*</sup>, <strong>Zhenghao Ni<sup>*</sup></strong>, Deepa Kundur
+  venue: NeurIPS 2025 Workshop on BrainBodyFM
+  badge: NeurIPS-W
+  thumb_icon: fa-solid fa-heart-pulse
+  links:
+    - { label: OpenReview, url: "https://openreview.net/forum?id=xypzPCMBah", icon: fa-solid fa-book-open }
+    - { label: PDF, url: "https://openreview.net/pdf?id=xypzPCMBah", icon: fa-regular fa-file-pdf }
+  bibtex: |-
+    @inproceedings{ali2025mtlnet,
+      title     = {Interpretable-{MTLNet}: A {Kolmogorov-Arnold} Network for Multitask Mental Health Prediction},
+      author    = {Ali, Mai and Ni, Zhenghao and Kundur, Deepa},
+      booktitle = {NeurIPS 2025 Workshop on BrainBodyFM},
+      year      = {2025}
+    }

@@ -38,35 +38,35 @@
   title: Learning via Self-Consistency for Diffusion-based Video Reasoning
   url: https://www.alphaxiv.org/abs/2609.36826
   authors: >-
-    <strong>Zhenghao Ni</strong>, Weimin Qiu, Meng Tang
+    <strong>Zhenghao Ni</strong>, Weimin Qiu, Justin Ngo, Meng Tang
   venue: arXiv preprint, 2026
   badge: arXiv
   thumb: /assets/img/pubs/video-self-consistency.jpg
   links:
     - { label: alphaXiv, url: "https://www.alphaxiv.org/abs/2609.36826", icon: fa-regular fa-file-lines }
     - { label: PDF, url: "https://arxiv.org/pdf/2609.36826", icon: fa-regular fa-file-pdf }
+    - { label: Project, url: "https://sc-video-reasoning.github.io/", icon: fa-solid fa-globe }
   abstract: >-
-    Video generation models have demonstrated emerging zero-shot capabilities for visual reasoning, perception, and
-    other vision tasks. However, diffusion-based video generation is inherently stochastic, while many downstream vision
-    tasks are deterministic. Motivated by the effectiveness of self-consistency in chain-of-thought reasoning for large
-    language models, we investigate whether self-consistency can similarly improve diffusion-based video reasoning. We
-    first introduce a training-free test-time scaling method that samples multiple video generations and aggregates
-    their predictions through self-consistency. Specifically, we aggregate extracted paths, locations, or masks from
-    multiple rollouts into a consensus prediction. To reduce the inference overhead of multi-rollout generation, we read
-    out predictions early in the denoising trajectory, which preserves consensus quality while reducing denoising steps
-    by more than half. We further propose Rejection Fine-Tuning (RFT) to distill consensus predictions into the video
-    generation model. The resulting model internalizes the benefit of multi-sample consensus and requires only a single
-    generation at inference time, while substantially outperforming the original model. Experiments on three tasks,
-    including maze solving, visual search, and referring segmentation, show that both our self-consistency inference and
-    consensus distillation dramatically improve video-based perception and reasoning, without requiring ground-truth
-    videos or task-specific verification. For visual search, self-consistency raises task accuracy from 48.4% for a
-    single generation to 99.0%. The distilled model retains much of the consensus benefit with a single rollout. For
-    4×4 maze solving, consensus-based training improves single-generation strict success rate from 72.0% to 84.0% with
-    the same inference latency.
+    While video diffusion models have demonstrated emerging zero-shot capability for visual reasoning and perception
+    tasks, their stochastic generations often produce inconsistent predictions for tasks requiring reliable, structured
+    outputs. Prior work has shown that self-consistency across stochastic video generations can improve diffusion-based
+    reasoning at test time. We systematically extend the test-time method to structured prediction problems such as
+    referring segmentation. However, test time scaling via self-consistency requires multiple rollouts and incurs much
+    more latency. We propose self-consistency as an intrinsic learning signal for post-training video diffusion models
+    without ground truth annotations or external verifiers. Specifically, our proposed Self-Consistency Fine-Tuning (SC-
+    FT) distills consensus predictions into the video generation model, while subsequent Self-Consistency Reinforcement
+    Learning (SC-RL) rewards generations according to their agreement with the consensus. The resulting model effectively
+    internalizes the benefit of multi-sample consensus and requires only a single generation at inference time, while
+    substantially outperforming the original model. To further reduce inference overhead, we read out predictions early in
+    the denoising trajectory, preserving consensus quality while cutting inference time per rollout by 52%. For visual
+    search, our method raises task accuracy from 48.4% for a single generation to 99.1%. For maze solving across three
+    layout sizes, SC-FT and SC-RL improve single generation strict validity from 59.1% to 66.1% and 95.6% with the same
+    inference latency. Also, for referring segmentation, SC-RL raises single-generation gIoU from 0.402 to 0.582, beyond
+    SC-FT 0.473.
   bibtex: |-
     @article{ni2026selfconsistency,
       title   = {Learning via Self-Consistency for Diffusion-based Video Reasoning},
-      author  = {Ni, Zhenghao and Qiu, Weimin and Tang, Meng},
+      author  = {Ni, Zhenghao and Qiu, Weimin and Ngo, Justin and Tang, Meng},
       journal = {arXiv preprint arXiv:2609.36826},
       year    = {2026}
     }

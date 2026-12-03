@@ -2,14 +2,14 @@
 # thumb: image under /assets/img/pubs/ (optional). links: label/url/icon. abstract and bibtex are optional.
 - id: lin2026wasd
   title: "WASD: Writing Agents Steer Dreams"
-  url: https://arxiv.org/abs/2612.02446
+  url: https://www.alphaxiv.org/abs/2612.02446
   authors: >-
     Xi Lin<sup>*</sup>, Zhixu Li<sup>*</sup>, Wenqian Zhang<sup>*</sup>, <strong>Zhenghao Ni</strong>, Dayong Fang, Jiachen Li
   venue: arXiv preprint, 2026
   badge: arXiv
   thumb: /assets/img/pubs/wasd.jpg
   links:
-    - { label: arXiv, url: "https://arxiv.org/abs/2612.02446", icon: fa-regular fa-file-lines }
+    - { label: alphaXiv, url: "https://www.alphaxiv.org/abs/2612.02446", icon: fa-regular fa-file-lines }
     - { label: PDF, url: "https://arxiv.org/pdf/2612.02446", icon: fa-regular fa-file-pdf }
     - { label: Project, url: "https://wasd-tasl.github.io/", icon: fa-solid fa-globe }
   abstract: >-
@@ -36,14 +36,14 @@
 
 - id: ni2026selfconsistency
   title: Learning via Self-Consistency for Diffusion-based Video Reasoning
-  url: https://arxiv.org/abs/2609.36826
+  url: https://www.alphaxiv.org/abs/2609.36826
   authors: >-
     <strong>Zhenghao Ni</strong>, Weimin Qiu, Meng Tang
   venue: arXiv preprint, 2026
   badge: arXiv
   thumb: /assets/img/pubs/video-self-consistency.jpg
   links:
-    - { label: arXiv, url: "https://arxiv.org/abs/2609.36826", icon: fa-regular fa-file-lines }
+    - { label: alphaXiv, url: "https://www.alphaxiv.org/abs/2609.36826", icon: fa-regular fa-file-lines }
     - { label: PDF, url: "https://arxiv.org/pdf/2609.36826", icon: fa-regular fa-file-pdf }
   abstract: >-
     Video generation models have demonstrated emerging zero-shot capabilities for visual reasoning, perception, and
@@ -73,14 +73,14 @@
 
 - id: ren2026flexiworld
   title: "FlexiWorld: Learning and Planning via Flexible Action Chunks Across Multiple Time Scales"
-  url: https://arxiv.org/abs/2609.35138
+  url: https://www.alphaxiv.org/abs/2609.35138
   authors: >-
     Shidu Ren<sup>*</sup>, Qilin Gu<sup>*</sup>, <strong>Zhenghao Ni<sup>*</sup></strong>, Junhan Sun, Jiaqi Wang, Damien Scieur, Yunze Liu
   venue: arXiv preprint, 2026
   badge: arXiv
   thumb: /assets/img/pubs/flexiworld.jpg
   links:
-    - { label: arXiv, url: "https://arxiv.org/abs/2609.35138", icon: fa-regular fa-file-lines }
+    - { label: alphaXiv, url: "https://www.alphaxiv.org/abs/2609.35138", icon: fa-regular fa-file-lines }
     - { label: PDF, url: "https://arxiv.org/pdf/2609.35138", icon: fa-regular fa-file-pdf }
   abstract: >-
     Latent world models predict future states for goal-directed planning using action chunks spanning multiple
